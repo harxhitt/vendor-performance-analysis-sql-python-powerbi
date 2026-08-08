@@ -1,0 +1,18 @@
+2026-08-04 20:21:18,843 - INFO - Ingesting purchases.csv into MySQL
+2026-08-04 20:22:34,063 - INFO - Ingesting purchase_prices.csv into MySQL
+2026-08-04 20:22:34,384 - INFO - Ingesting vendor_invoice.csv into MySQL
+2026-08-04 20:22:34,701 - INFO - Ingesting begin_inventory.csv into MySQL
+2026-08-04 20:22:38,918 - INFO - Ingesting end_inventory.csv into MySQL
+2026-08-04 20:22:56,850 - INFO - Ingesting sales.csv into MySQL
+2026-08-04 20:29:04,346 - INFO - ---------------- Ingestion Complete ----------------
+2026-08-04 20:29:04,346 - INFO - Total Time Taken: 7.81 minutes
+2026-08-09 02:09:09,103 - INFO - Ingesting LowTurnoverVendor.csv into MySQL
+2026-08-09 02:09:13,185 - INFO - Ingesting purchases.csv into MySQL
+2026-08-09 02:10:30,976 - INFO - Ingesting purchase_prices.csv into MySQL
+2026-08-09 02:10:31,298 - INFO - Ingesting OriginalDataset.csv into MySQL
+2026-08-09 02:10:31,742 - INFO - Ingesting vendor_invoice.csv into MySQL
+2026-08-09 02:10:32,053 - INFO - Ingesting begin_inventory.csv into MySQL
+2026-08-09 02:10:36,180 - INFO - Ingesting PurchaseContribution.csv into MySQL
+2026-08-09 02:10:36,196 - INFO - Ingesting BrandPerformance.csv into MySQL
+2026-08-09 02:10:36,443 - INFO - Ingesting end_inventory.csv into MySQL
+2026-08-09 02:10:40,892 - INFO - Ingesting Vendor_sales_summary.csv into MySQL
